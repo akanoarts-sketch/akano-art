@@ -1,0 +1,24 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: ajouts
+    label: Images et liens
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: galerie
+        label: Images
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Image, type: image }
+          - { name: titre, label: Titre, type: string }
+      - name: liens
+        label: Liens
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom, type: string }
+          - { name: url, label: Adresse, type: string }
